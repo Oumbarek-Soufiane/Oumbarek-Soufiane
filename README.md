@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Soufiane Oumbarek
 
-💻 **Full-Stack Developer | Software Engineer | UI/UX Designer**
+💻 **Full-Stack Developer |  UI/UX Designer**
 
 I'm passionate about building innovative digital solutions, developing modern web applications, and creating intuitive user experiences. I enjoy combining technology and creativity to turn ideas into functional and visually appealing products.
 
